@@ -1,0 +1,11 @@
+{
+  "project": "18_SINDy",
+  "samples": 5000,
+  "library_terms": 10,
+  "discovered_dx": "dx/dt = -9.99 x +9.99 y",
+  "discovered_dy": "dy/dt = +27.96 x -0.99 y -1.00 xz",
+  "discovered_dz": "dz/dt = -2.67 z +1.00 xy",
+  "coeff_recovery_error": 9.993,
+  "noise_std": 0.02,
+  "seed": 0
+}
